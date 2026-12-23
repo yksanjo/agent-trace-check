@@ -1,3 +1,5 @@
+> **Moved:** this project now lives in [agent-guard](https://github.com/yksanjo/agent-guard) as [`agent_guard.trace_check`](https://github.com/yksanjo/agent-guard/blob/main/docs/trace_check.md), with its full history. This repo is archived.
+
 # agent-trace-check
 
 Offline validator for agent tool-call traces.
